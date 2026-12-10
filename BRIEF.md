@@ -106,7 +106,7 @@ charges twice, faster) kalah karena trope "charges twice" lebih familiar.
 - [x] Entry memenuhi gate RULES.txt (154 karakter, 1 kalimat, UTF-8)
 - [x] main.py 2x byte-identik (sha256: fab098e8282f058ca116a464d6d7a514db1600935f3b7a481e2a34f4ebaf37be)
 - [x] Revisi via edit (README duplikasi diperbaiki via edit; main.py guard gate ditambah via edit)
-- [ ] Kit check lolos (thinking_reproduces ≥30%, thinking_revised pass)
+- [x] Kit check VALIDASI lolos kecuali thinking_priced (15 passed / 1 failed / 6 skipped / 3 at-submission; thinking_reproduces 93,9% 156/166; thinking_revised PASS; thinking_fresh PASS; license_osi PASS; repo_created_after_open PASS; transcripts_run_record PASS). thinking_priced FAIL karena 0 usage rows — subagent rows baru ada SETELAH run berakhir (kit + runbook btc-race Step 1): koordinator HARUS re-bundle dengan --muse-usage setelah run ini selesai, lalu check ulang (target 16 passed / 0 failed) baru submit. JANGAN submit validation bundle (sha256 b1a3e6969da54d0e6213fc246dd6c6781bc1bd93eb00da07e929656ef04458cd).
 - [ ] `git status` bersih, tanpa file kit ter-commit
 - [ ] BRIEF.md lengkap (semua seksi A–F terisi)
 - [ ] CANDIDATES.md ada
